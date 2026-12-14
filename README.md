@@ -117,19 +117,25 @@ I aim to build systems that go beyond proof of concept and meet practical requir
 
 ## GitHub Statistics
 
+
 <div align="center">
 
 <a href="https://github.com/nikhilgoral28">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nikhilgoral28&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics for Nikhil Goral" />
+  <img height="165"
+    src="https://YOUR-VERCEL-DOMAIN/api?username=nikhilgoral28&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&count_private=true&include_all_commits=true"
+    alt="GitHub statistics for Nikhil Goral" />
 </a>
+
 <a href="https://github.com/nikhilgoral28">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikhilgoral28&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used programming languages" />
+  <img height="165"
+    src="https://YOUR-VERCEL-DOMAIN/api/top-langs/?username=nikhilgoral28&layout=compact&theme=tokyonight&hide_border=true&count_private=true"
+    alt="Most-used programming languages" />
 </a>
 
 <br />
 
-
 </div>
+
 
 <br />
 
