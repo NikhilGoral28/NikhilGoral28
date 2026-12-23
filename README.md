@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=210&section=header&text=Nikhil%20Goral&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Applied%20AI%20%C2%B7%20Forward%20Deployed%20Engineering&descSize=18&descAlignY=58" alt="Nikhil Goral - AI/ML Engineer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=210&section=header&text=Nikhil%20Goral&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20Applied%20AI%20%C2%B7%20Forward%20Deployed%20Engineer&descSize=18&descAlignY=58" alt="Nikhil Goral - AI/ML Engineer" width="100%" />
 
 **Building intelligent systems that solve real-world problems.**
 
